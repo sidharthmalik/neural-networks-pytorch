@@ -52,7 +52,6 @@ jupyter notebook
 - [John Elder](https://www.youtube.com/watch?v=JHWqWIoac2I)
 - [3Blue 1Brown](https://youtube.com/playlist?list=PLZHQObOWTQDNU6R1_67000Dx_ZCJB-3pi&si=1BG7dp3bNfdxFtuB)
 - [PyTorch official tutorials](https://pytorch.org/tutorials/)
-- <Add books, papers, blogs>
 
 ## 📝 Notes on This Repo
 
